@@ -1,3 +1,24 @@
+// geckit-plugin.json
+var geckit_plugin_default = {
+  apiVersion: 1,
+  entry: "index.mjs",
+  provider: {
+    id: "plugin:zcode",
+    family: "plugin:zcode",
+    name: "ZCode",
+    shortName: "ZCode",
+    icon: "zcode",
+    iconPath: "M8.38 1.61L7.33 3.1C7.16 3.33 6.89 3.48 6.6 3.48H0.87V1.6C0.87 1.61 8.38 1.61 8.38 1.61ZM15.5 1.61L6.5 14.36H0.5L9.5 1.61H15.5ZM7.63 14.36L8.68 12.86C8.85 12.63 9.12 12.48 9.41 12.48H15.13V14.36H7.63V14.36Z",
+    browser: "none",
+    loginCommand: "zcode login",
+    planName: "Z.ai Coding Plan",
+    resumeCommand: "zcode --resume {id}",
+    localOnly: true,
+    instructions: "own",
+    source: "https://github.com/lnetrebskii/geckit-zcode"
+  }
+};
+
 // src/provider.mjs
 import { randomUUID as randomUUID2 } from "node:crypto";
 import { isAbsolute as isAbsolute2 } from "node:path";
@@ -952,7 +973,8 @@ var INFO = {
   family: FAMILY,
   name: "ZCode",
   shortName: "ZCode",
-  icon: "zcode",
+  icon: geckit_plugin_default.provider.icon,
+  iconPath: geckit_plugin_default.provider.iconPath,
   loginCommand: "zcode login",
   planName: "Z.ai Coding Plan",
   resumeCommand: "zcode --resume {id}",

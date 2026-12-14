@@ -3,6 +3,7 @@
 // A new conversation starts as `new-<uuid>` and is renamed by GeckIt to the
 // `sess_…` id zcode gives it, which the `started` signal says.
 
+import manifest from '../geckit-plugin.json' with { type: 'json' }
 import { randomUUID } from 'node:crypto'
 import { isAbsolute } from 'node:path'
 
@@ -30,7 +31,8 @@ const INFO = {
   family: FAMILY,
   name: 'ZCode',
   shortName: 'ZCode',
-  icon: 'zcode',
+  icon: manifest.provider.icon,
+  iconPath: manifest.provider.iconPath,
   loginCommand: 'zcode login',
   planName: 'Z.ai Coding Plan',
   resumeCommand: 'zcode --resume {id}',

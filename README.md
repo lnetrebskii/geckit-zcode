@@ -41,6 +41,10 @@ The plugin finds `zcode` through `GECKIT_ZCODE_COMMAND` (an absolute path), then
 
 `<GeckIt userData>/provider-logs/plugin-zcode.jsonl` records session ids and outcomes (`turn.started`, `approval.asked`, `turn.ended`, …), never prompts, replies, tool input, the plan token or any credential.
 
+## Provider icon
+
+Monochrome mark from the [official ZCode logo](https://github.com/zai-org/ZCode/blob/main/packages/ui/src/components/ui/ZCodeAboutLogo.tsx).
+
 ## Development
 
 Node 22+:
